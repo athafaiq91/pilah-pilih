@@ -1,12 +1,11 @@
 ---
 title: PilahPilih
-emoji: 📊
-colorFrom: indigo
-colorTo: yellow
+emoji: ♻️
+colorFrom: green
+colorTo: emerald
 sdk: docker
+app_port: 7860
 pinned: false
-license: mit
-short_description: Klasifikasi Sampah Interaktif Berbasis AI
+disable_embedding: false
+show_window: true
 ---
-
-Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
