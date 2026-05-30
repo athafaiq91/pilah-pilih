@@ -109,6 +109,13 @@ transform = transforms.Compose([
 async def serve_frontend():
     return FileResponse("index.html")
 
+# Menetapkan rute tautan API khusus untuk mengecek status keaktifan aplikasi (anti-sleep)
+@app.get("/ping")
+async def ping_server():
+    
+    # Mengembalikan status hidup sederhana tanpa memproses model AI
+    return {"status": "alive"}
+
 # Menetapkan rute tautan API untuk menerima data prediksi
 @app.post("/predict")
 async def predict_image(file: UploadFile = File(...)):
