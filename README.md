@@ -1,15 +1,3 @@
----
-title: PilahPilih
-emoji: ♻️
-colorFrom: green
-colorTo: green
-sdk: docker
-app_port: 7860
-pinned: false
-disable_embedding: false
-show_window: true
----
-
 # PilahPilih
 
 Aplikasi web untuk mengklasifikasikan foto sampah menggunakan model ResNet-50 (PyTorch) dan backend FastAPI. Frontend statis (`index.html`, `index.js`) disajikan langsung oleh server FastAPI yang sama.
